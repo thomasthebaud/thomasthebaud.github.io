@@ -29,6 +29,13 @@
   year: 2026
   url: "https://arxiv.org/pdf/2610.10208"
 
+- project: AudioSceneDescriptions
+  title: "Dyship: Leveraging Acoustic Features For Speaker Relationship Classification From Dyadic Conversations"
+  author: "Kieran Sturges"
+  venue: "Arxiv Preprint"
+  year: 2026
+  url: "https://arxiv.org/abs/2611.14241"
+
 # ADPIE
 - project: ADPIE
   title: "Cross-Corpus and Cross-domain Handwriting Assessment of NeuroDegenerative Diseases via Time-Series-to-Image Conversion"
