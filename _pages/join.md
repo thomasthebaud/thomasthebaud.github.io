@@ -64,7 +64,7 @@ I am currently looking for motivated students to join a range of research projec
       <li>Raphaël Duroselle: <a href="mailto:raphael.duroselle-fourcade@polytechnique.edu">raphael.duroselle-fourcade@polytechnique.edu</a></li>
     </ul>
     <p><strong><a href="{{ site.baseurl }}/assets/internships/AMIAD_2027/%5BStage%20AMIAD%202027%5D%20Radio_data_simulation.pdf">Download PDF</a></strong></p>
-    <p><a class="btn" href="https://careers.flatchr.io/fr/company/amiad/vacancy/bejyy9lry3mdzl7o-stage-simulation-de-donnees-radio-pour-lentrainement-des-systemes-de-traitement-de-la-parole">apply here</a></p>
+    <p class="teaching-card__actions"><a class="btn teaching-card__apply" href="https://careers.flatchr.io/fr/company/amiad/vacancy/bejyy9lry3mdzl7o-stage-simulation-de-donnees-radio-pour-lentrainement-des-systemes-de-traitement-de-la-parole">Apply here</a></p>
   </article>
 
   <article class="teaching-card">
@@ -91,7 +91,7 @@ I am currently looking for motivated students to join a range of research projec
       <li>Christophe Servan: <a href="mailto:christophe.servan@polytechnique.edu">christophe.servan@polytechnique.edu</a></li>
     </ul>
     <p><strong><a href="{{ site.baseurl }}/assets/internships/AMIAD_2027/%5BStage%20AMIAD%202027%5D%20Agentic_LLM_as_a_reviewer_AMIAD_2027.pdf">Download PDF</a></strong></p>
-    <p><a class="btn" href="https://careers.flatchr.io/fr/company/amiad/vacancy/d86rjpggxzlpe17e-stage-de-6-mois-etude-dapproches-agentiques-fondees-sur-des-llm-pour-la-relecture-darticles">apply here</a></p>
+    <p class="teaching-card__actions"><a class="btn teaching-card__apply" href="https://careers.flatchr.io/fr/company/amiad/vacancy/d86rjpggxzlpe17e-stage-de-6-mois-etude-dapproches-agentiques-fondees-sur-des-llm-pour-la-relecture-darticles">Apply here</a></p>
   </article>
 
   <article class="teaching-card">
@@ -114,7 +114,7 @@ I am currently looking for motivated students to join a range of research projec
       <li>Raphaël Duroselle: <a href="mailto:raphael.duroselle-fourcade@polytechnique.edu">raphael.duroselle-fourcade@polytechnique.edu</a></li>
     </ul>
     <p><strong><a href="{{ site.baseurl }}/assets/internships/AMIAD_2027/%5BStage%20AMIAD%202027%5D%20Audio_deepfake_gallery.pdf">Download PDF</a></strong></p>
-    <p><a class="btn" href="https://careers.flatchr.io/fr/company/amiad/vacancy/exy5jpxw3r89z7lv-stage-de-6-mois-detection-de-deepfakes-audios-en-fonction-dune-base-de-signatures">apply here</a></p>
+    <p class="teaching-card__actions"><a class="btn teaching-card__apply" href="https://careers.flatchr.io/fr/company/amiad/vacancy/exy5jpxw3r89z7lv-stage-de-6-mois-detection-de-deepfakes-audios-en-fonction-dune-base-de-signatures">Apply here</a></p>
   </article>
 
   <article class="teaching-card">
@@ -127,7 +127,7 @@ I am currently looking for motivated students to join a range of research projec
       <li>Jean-François Bonastre: <a href="mailto:jean-francois.bonastre@polytechnique.edu">jean-francois.bonastre@polytechnique.edu</a></li>
     </ul>
     <p><strong><a href="{{ site.baseurl }}/assets/internships/AMIAD_2027/%5BStage%20AMIAD%202027%5D%20St%C3%A9ganographie_audio___D%C3%A9tection___Identification.pdf">Download PDF</a></strong></p>
-    <p><a class="btn" href="https://careers.flatchr.io/fr/company/amiad/vacancy/zndrr9bbw7m9yqqy-stage-steganographie-et-tatouage-audio-robustesse-detection-et-identification">apply here</a></p>
+    <p class="teaching-card__actions"><a class="btn teaching-card__apply" href="https://careers.flatchr.io/fr/company/amiad/vacancy/zndrr9bbw7m9yqqy-stage-steganographie-et-tatouage-audio-robustesse-detection-et-identification">Apply here</a></p>
   </article>
 
   <article class="teaching-card">
@@ -140,7 +140,7 @@ I am currently looking for motivated students to join a range of research projec
       <li>Christophe Servan: <a href="mailto:christophe.servan@polytechnique.edu">christophe.servan@polytechnique.edu</a></li>
     </ul>
     <p><strong><a href="{{ site.baseurl }}/assets/internships/AMIAD_2027/%5BStage%20AMIAD%202027%5D%20Deepfake_documentaire_AMIAD_2027.pdf">Download PDF</a></strong></p>
-    <p><a class="btn" href="https://careers.flatchr.io/fr/company/amiad/vacancy/olm5nddxr5gdagbz-stage-de-6-mois">apply here</a></p>
+    <p class="teaching-card__actions"><a class="btn teaching-card__apply" href="https://careers.flatchr.io/fr/company/amiad/vacancy/olm5nddxr5gdagbz-stage-de-6-mois">Apply here</a></p>
   </article>
 
 </div>

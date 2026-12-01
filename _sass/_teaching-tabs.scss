@@ -51,6 +51,24 @@
   }
 }
 
+.teaching-card__actions {
+  text-align: right;
+}
+
+.teaching-card__apply {
+  background-color: #2563eb;
+
+  &:hover,
+  &:focus {
+    background-color: #1d4ed8;
+  }
+
+  &:focus-visible {
+    outline: 2px solid #1d4ed8;
+    outline-offset: 2px;
+  }
+}
+
 .teaching-card__header {
   h2 {
     margin: 0;
