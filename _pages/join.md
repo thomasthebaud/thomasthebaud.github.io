@@ -13,7 +13,7 @@ I am currently looking for motivated students to join a range of research projec
 
 <div class="teaching-tabs" role="tablist" aria-label="Research opportunities">
   <button class="teaching-tabs__button active" id="internships-tab" type="button" role="tab" aria-selected="true" aria-controls="internships-opportunities" data-teaching-tab="internships-opportunities">
-    Masters Internships (3)
+    Masters Internships (6)
   </button>
   <button class="teaching-tabs__button" id="phd-tab" type="button" role="tab" aria-selected="false" aria-controls="phd-opportunities" tabindex="-1" data-teaching-tab="phd-opportunities">
     PhD Positions (1)
@@ -64,6 +64,7 @@ I am currently looking for motivated students to join a range of research projec
       <li>Raphaël Duroselle: <a href="mailto:raphael.duroselle-fourcade@polytechnique.edu">raphael.duroselle-fourcade@polytechnique.edu</a></li>
     </ul>
     <p><strong><a href="{{ site.baseurl }}/assets/internships/AMIAD_2027/%5BStage%20AMIAD%202027%5D%20Radio_data_simulation.pdf">Download PDF</a></strong></p>
+    <p><a class="btn" href="https://careers.flatchr.io/fr/company/amiad/vacancy/bejyy9lry3mdzl7o-stage-simulation-de-donnees-radio-pour-lentrainement-des-systemes-de-traitement-de-la-parole">apply here</a></p>
   </article>
 
   <article class="teaching-card">
@@ -90,6 +91,7 @@ I am currently looking for motivated students to join a range of research projec
       <li>Christophe Servan: <a href="mailto:christophe.servan@polytechnique.edu">christophe.servan@polytechnique.edu</a></li>
     </ul>
     <p><strong><a href="{{ site.baseurl }}/assets/internships/AMIAD_2027/%5BStage%20AMIAD%202027%5D%20Agentic_LLM_as_a_reviewer_AMIAD_2027.pdf">Download PDF</a></strong></p>
+    <p><a class="btn" href="https://careers.flatchr.io/fr/company/amiad/vacancy/d86rjpggxzlpe17e-stage-de-6-mois-etude-dapproches-agentiques-fondees-sur-des-llm-pour-la-relecture-darticles">apply here</a></p>
   </article>
 
   <article class="teaching-card">
@@ -102,30 +104,43 @@ I am currently looking for motivated students to join a range of research projec
   </article>
 
   <article class="teaching-card">
-    <header class="teaching-card__header teaching-card__header--attributed">
+    <header class="teaching-card__header">
       <h2>Audio Deepfake Detection Using a Database of Signatures</h2>
-      <span class="teaching-card__status">Filled</span>
     </header>
     <p><strong>Description:</strong> Develop an audio deepfake detection system based on a generator signature database. The goal is to decouple the set of attacks considered by the detector from model training, allowing new generators to be added without retraining.</p>
-    <p><strong>Points of contact:</strong> Thomas Thebaud, Raphaël Duroselle</p>
+    <p><strong>Points of contact:</strong></p>
+    <ul>
+      <li>Thomas Thebaud: <a href="mailto:thomas.thebaud@polytechnique.edu">thomas.thebaud@polytechnique.edu</a></li>
+      <li>Raphaël Duroselle: <a href="mailto:raphael.duroselle-fourcade@polytechnique.edu">raphael.duroselle-fourcade@polytechnique.edu</a></li>
+    </ul>
+    <p><strong><a href="{{ site.baseurl }}/assets/internships/AMIAD_2027/%5BStage%20AMIAD%202027%5D%20Audio_deepfake_gallery.pdf">Download PDF</a></strong></p>
+    <p><a class="btn" href="https://careers.flatchr.io/fr/company/amiad/vacancy/exy5jpxw3r89z7lv-stage-de-6-mois-detection-de-deepfakes-audios-en-fonction-dune-base-de-signatures">apply here</a></p>
   </article>
 
   <article class="teaching-card">
-    <header class="teaching-card__header teaching-card__header--attributed">
+    <header class="teaching-card__header">
       <h2>Audio Steganography and Watermarking: Robustness, Detection, and Identification</h2>
-      <span class="teaching-card__status">Filled</span>
     </header>
     <p><strong>Description:</strong> Implement and compare state-of-the-art open-source audio steganography solutions, then develop neural network-based solutions for detecting the presence of steganography/watermarking in audio recordings and identifying the method used.</p>
-    <p><strong>Point of contact:</strong> Jean-François Bonastre</p>
+    <p><strong>Point of contact:</strong></p>
+    <ul>
+      <li>Jean-François Bonastre: <a href="mailto:jean-francois.bonastre@polytechnique.edu">jean-francois.bonastre@polytechnique.edu</a></li>
+    </ul>
+    <p><strong><a href="{{ site.baseurl }}/assets/internships/AMIAD_2027/%5BStage%20AMIAD%202027%5D%20St%C3%A9ganographie_audio___D%C3%A9tection___Identification.pdf">Download PDF</a></strong></p>
+    <p><a class="btn" href="https://careers.flatchr.io/fr/company/amiad/vacancy/zndrr9bbw7m9yqqy-stage-steganographie-et-tatouage-audio-robustesse-detection-et-identification">apply here</a></p>
   </article>
 
   <article class="teaching-card">
-    <header class="teaching-card__header teaching-card__header--attributed">
+    <header class="teaching-card__header">
       <h2>Legal Document Deepfake: Document Fraud Detection in the Judicial Field</h2>
-      <span class="teaching-card__status">Filled</span>
     </header>
     <p><strong>Description:</strong> Study automatically falsified documents using generative tools in the legal context. Establish a state-of-the-art of techniques for detecting fake documents, including counterfeit documents and falsified authentic documents.</p>
-    <p><strong>Point of contact:</strong> Christophe Servan</p>
+    <p><strong>Point of contact:</strong></p>
+    <ul>
+      <li>Christophe Servan: <a href="mailto:christophe.servan@polytechnique.edu">christophe.servan@polytechnique.edu</a></li>
+    </ul>
+    <p><strong><a href="{{ site.baseurl }}/assets/internships/AMIAD_2027/%5BStage%20AMIAD%202027%5D%20Deepfake_documentaire_AMIAD_2027.pdf">Download PDF</a></strong></p>
+    <p><a class="btn" href="https://careers.flatchr.io/fr/company/amiad/vacancy/olm5nddxr5gdagbz-stage-de-6-mois">apply here</a></p>
   </article>
 
 </div>
