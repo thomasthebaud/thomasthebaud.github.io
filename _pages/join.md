@@ -95,15 +95,6 @@ I am currently looking for motivated students to join a range of research projec
   </article>
 
   <article class="teaching-card">
-    <header class="teaching-card__header teaching-card__header--attributed">
-      <h2>Streaming Masking of Personal Information in Speech</h2>
-      <span class="teaching-card__status">Filled</span>
-    </header>
-    <p><strong>Description:</strong> Develop a speech anonymization system capable of detecting personal information and modifying speaker words with minimal latency. The system should maintain speech intelligibility while removing personally identifiable information.</p>
-    <p><strong>Point of contact:</strong> Thomas Thebaud</p>
-  </article>
-
-  <article class="teaching-card">
     <header class="teaching-card__header">
       <h2>Audio Deepfake Detection Using a Database of Signatures</h2>
     </header>
@@ -141,6 +132,15 @@ I am currently looking for motivated students to join a range of research projec
     </ul>
     <p><strong><a href="{{ site.baseurl }}/assets/internships/AMIAD_2027/%5BStage%20AMIAD%202027%5D%20Deepfake_documentaire_AMIAD_2027.pdf">Download PDF</a></strong></p>
     <p class="teaching-card__actions"><a class="btn teaching-card__apply" href="https://careers.flatchr.io/fr/company/amiad/vacancy/olm5nddxr5gdagbz-stage-de-6-mois">Apply here</a></p>
+  </article>
+
+  <article class="teaching-card">
+    <header class="teaching-card__header teaching-card__header--attributed">
+      <h2>Streaming Masking of Personal Information in Speech</h2>
+      <span class="teaching-card__status">Filled</span>
+    </header>
+    <p><strong>Description:</strong> Develop a speech anonymization system capable of detecting personal information and modifying speaker words with minimal latency. The system should maintain speech intelligibility while removing personally identifiable information.</p>
+    <p><strong>Point of contact:</strong> Thomas Thebaud</p>
   </article>
 
 </div>
