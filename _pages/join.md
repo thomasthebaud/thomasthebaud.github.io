@@ -78,6 +78,7 @@ I am currently looking for motivated students to join a range of research projec
       <li>Thomas Thebaud: <a href="mailto:thomas.thebaud@polytechnique.edu">thomas.thebaud@polytechnique.edu</a></li>
     </ul>
     <p><strong><a href="{{ site.baseurl }}/assets/internships/AMIAD_2027/%5BStage%20AMIAD%202027%5DStreaming_Spoken_Document_Retrieval.pdf">Download PDF</a></strong></p>
+    <p class="teaching-card__actions"><a class="btn teaching-card__apply" href="https://careers.flatchr.io/fr/company/amiad/vacancy/gyxmvp3qya7n8mzr-stage-de-6-mois-recherche-et-affichage-de-documents-en-temps-reel-a-partir-de-conversations-en-parole-spontanees">Apply here</a></p>
   </article>
 
   <article class="teaching-card">
